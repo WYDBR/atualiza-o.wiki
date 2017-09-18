@@ -34,7 +34,7 @@ proveitoso do que o Pesadelo (M).
 
 
 
-5 - Premium Neil - (****Em Processo****)
+5 - Premium Neil - (**Em Processo - 97% Para finalizar**)
 * Inserir ração de Tigre de Fogo (Pac com 100).
 * Ração de Svaldfire-Sleipnir (Pac com 100).
 * Selo das Almas (10k)
