@@ -1,4 +1,4 @@
-_Acompanhe em tempo real o status de cada modificação in-game._
+Acompanhe em tempo real o status de cada modificação in-game.
 
 
 1 - Revitalização do Deserto Noatun - (**Em Processo - 60% Para finalizar**)
