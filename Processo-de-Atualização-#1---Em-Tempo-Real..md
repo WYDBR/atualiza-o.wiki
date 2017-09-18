@@ -10,7 +10,7 @@
 
 2 - Arena PvP  - (**Processo em 90%**)
 * _Corrigir Registro de Grupo._
-* _ Alem do bônus, adicionar ao time vencedor uma Refinação Abençoada +0._
+* _Alem do bônus, adicionar ao time vencedor uma Refinação Abençoada +0._
 
 # 
 
