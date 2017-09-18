@@ -1,7 +1,7 @@
 Acompanhe em tempo real o status de cada modificação in-game.
 
 
-1 - Revitalização do Deserto Noatum - **Em Processo.**
+1 - Revitalização do Deserto Noatun - <FONT color=#ff0000>****Em Processo.****</FONT>
 
 * Aumento da taxa de experiência obtida através do abate dos Taurons. Incentivar o UP no pilar, área PvP. De forma com que seja mais 
 proveitoso do que o Pesadelo (M).
