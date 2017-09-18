@@ -57,7 +57,8 @@
 # 
 
 8 - Guerra de Torres  (**Finalizado 100%**)
- Alterar horário para 23 horas no horário de Brasília.
+* Alterar horário para 23 horas no horário de Brasília.
+
 
 
 # 
