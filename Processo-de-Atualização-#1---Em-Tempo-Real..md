@@ -1,7 +1,7 @@
 Acompanhe em tempo real o status de cada modificação in-game.
 
 
-1 - Revitalização do Deserto Noatun - <FONT color=#ff0000>****Em Processo.****</FONT>
+1 - Revitalização do Deserto Noatun - (****Em Processo****)
 
 * Aumento da taxa de experiência obtida através do abate dos Taurons. Incentivar o UP no pilar, área PvP. De forma com que seja mais 
 proveitoso do que o Pesadelo (M).
@@ -11,20 +11,20 @@ proveitoso do que o Pesadelo (M).
 
 
 
-2 - Arena PvP **Em Processo - 90% Para finalizar**
+2 - Arena PvP  - (**Em Processo - 90% Para finalizar**)
 * Além dos despojos dos perdedores, o vencedor recebe uma Refinação Abençoada +0.
 
 
 
 
-3 - Coliseu **Em Processo.**
+3 - Coliseu - (****Em Processo****)
 * Exclusivo para personagens MORTAIS;
 * Proibida utilização de Nyerds;
 * Premiação: Fame Guild ou Gold.
 
 
 
-4 - Corrigir Bugs **Em Processo.**
+4 - Corrigir Bugs - (****Em Processo****)
 * Bug Critico.
 * Bug Evocação Macro.
 * Bug Auto Mensagem não aparece acentos.
@@ -34,7 +34,7 @@ proveitoso do que o Pesadelo (M).
 
 
 
-5 - Premium Neil **Em Processo.**
+5 - Premium Neil - (****Em Processo****)
 * Inserir ração de Tigre de Fogo (Pac com 100).
 * Ração de Svaldfire-Sleipnir (Pac com 100).
 * Selo das Almas (10k)
