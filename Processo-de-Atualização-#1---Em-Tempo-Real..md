@@ -9,6 +9,7 @@
 
 
 2 - Arena PvP  - (**Processo em 90%**)
+* _Corrigir Registro de Grupo._
 * _Além dos despojos dos perdedores, o vencedor recebe uma Refinação Abençoada +0._
 
 # 
@@ -57,7 +58,7 @@
 # 
 
 8 - Guerra de Torres  (**Finalizado 100%**)
-* Alterar horário para 23 horas no horário de Brasília.
+* Alterar horário para 23horas no horário de Brasília.
 
 
 
