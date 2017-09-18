@@ -1,21 +1,24 @@
-1 - Revitalização do Deserto Noatum
+Acompanhe em tempo real o status de cada modificação in-game.
+
+
+1 - Revitalização do Deserto Noatum - **Em Processo.**
 
 * Aumento da taxa de experiência obtida através do abate dos Taurons. Incentivar o UP no pilar, área PvP. De forma com que seja mais 
 proveitoso do que o Pesadelo (M).
-* Continuar com o sistema de Fama pela quantidade de tauron abatido.
+* Continuar com o sistema de Fama pela quantidade de tauron abatido. *Finalizado**
 * BOSS Noatum -> Inserir um novo boss, ou modificar o HP do Lugefer e possibilitar o drop de refinação abençoada +0 (ainda que difícil)
 
 
-2 - Arena PvP
+2 - Arena PvP **Em Processo - 90% Para finalizar**
 * Além dos despojos dos perdedores, o vencedor recebe uma Refinação Abençoada +0.
 
 
-3 - Coliseu 
+3 - Coliseu **Em Processo.**
 * Exclusivo para personagens MORTAIS;
 * Proibida utilização de Nyerds;
 * Premiação: Fame Guild ou Gold.
 
-4 - Corrigir Bugs
+4 - Corrigir Bugs **Em Processo.**
 * Bug Critico.
 * Bug Evocação Macro.
 * Bug Auto Mensagem não aparece acentos.
@@ -23,13 +26,13 @@ proveitoso do que o Pesadelo (M).
 * Bug Pista +3 não ganha runas, (Canal Sephira).
 
 
-5 - Premium Neil
+5 - Premium Neil **Em Processo.**
 * Inserir ração de Tigre de Fogo (Pac com 100).
 * Ração de Svaldfire-Sleipnir (Pac com 100).
 * Selo das Almas (10k)
 
 
-6 - Cubo da Maldade.
+6 - Cubo da Maldade. **Em Processo - 89% Para finalizar**
 * Ao entrar não aparece o Quiz.
 
-7 - Liberar RvR aos Sábados.
+7 - Liberar RvR aos Sábados. **Em Processo.**
