@@ -38,7 +38,7 @@
 
 
 
-5 - Premium Neil - (**Em Processo - 95% Para finalizar**)
+5 - Premium Neil - (**Em Processo - 90% Para finalizar**)
 * _Inserir ração de Tigre de Fogo._
 * _Ração de Svaldfire-Sleipnir._
 * _Selo das Almas (10k)_
