@@ -8,13 +8,13 @@ Acompanhe em tempo real o status de cada modificação in-game.
 * Continuar com o sistema de Fama pela quantidade de tauron abatido.  **Finalizado 100%**
 * BOSS Noatum -> Inserir um novo boss, ou modificar o HP do Lugefer e possibilitar o drop de refinação abençoada +0 (ainda que difícil)
 
-
+# 
 
 
 2 - Arena PvP  - (**Em Processo - 90% Para finalizar**)
 * Além dos despojos dos perdedores, o vencedor recebe uma Refinação Abençoada +0.
 
-
+# 
 
 
 3 - Coliseu - (****Em Processo****)
@@ -22,7 +22,7 @@ Acompanhe em tempo real o status de cada modificação in-game.
 * Proibida utilização de Nyerds;
 * Premiação: Fame Guild ou Gold.
 
-
+# 
 
 4 - Corrigir Bugs - (****Em Processo****)
 * Bug Critico.
@@ -35,7 +35,7 @@ Acompanhe em tempo real o status de cada modificação in-game.
 
 
 
-
+# 
 
 
 
@@ -47,20 +47,14 @@ Acompanhe em tempo real o status de cada modificação in-game.
 * Selo das Almas (10k)
 
 
-
+# 
 
 6 - Cubo da Maldade. - (**Em Processo - 89% Para finalizar**)
 * Ao entrar não aparece o Quiz.
 
-
+# 
 
 7 - Liberar RvR aos Sábados. - (****Em Processo****)
 
 
-
-
-
-- mobs após mortos continuam na tela, fazendo com q o personagem na mude de target.
-
-- problemas no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3
-- ban automático por invasão de pista msm a mesma não ocorrendo.
+# 
