@@ -41,9 +41,9 @@ Acompanhe em tempo real o status de cada modificação in-game.
 
 
 
-5 - Premium Neil - (**Em Processo - 97% Para finalizar**)
-* Inserir ração de Tigre de Fogo (Pac com 100).
-* Ração de Svaldfire-Sleipnir (Pac com 100).
+5 - Premium Neil - (**Em Processo - 95% Para finalizar**)
+* Inserir ração de Tigre de Fogo.
+* Ração de Svaldfire-Sleipnir.
 * Selo das Almas (10k)
 
 
