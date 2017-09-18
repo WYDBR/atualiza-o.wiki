@@ -14,7 +14,7 @@
 # 
 
 
-3 - Coliseu - (****Em Processo****)
+3 - Coliseum - (****Em Processo****)
 * _Exclusivo para personagens MORTAIS;_
 * _Proibida utilização de Nyerds;_
 *_ Premiação: Fame Guild ou Gold._
