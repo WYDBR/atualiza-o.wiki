@@ -1,11 +1,11 @@
 Acompanhe em tempo real o status de cada modificação in-game.
 
 
-1 - Revitalização do Deserto Noatun - (****Em Processo****)
+1 - Revitalização do Deserto Noatun - (**Em Processo - 60% Para finalizar**)
 
 * Aumento da taxa de experiência obtida através do abate dos Taurons.
 * Incentivar o UP no pilar, área PvP, de forma com que seja mais proveitoso do que o Pesadelo (M).
-* Continuar com o sistema de Fama pela quantidade de tauron abatido. **Finalizado**
+* Continuar com o sistema de Fama pela quantidade de tauron abatido.  **Finalizado 100%**
 * BOSS Noatum -> Inserir um novo boss, ou modificar o HP do Lugefer e possibilitar o drop de refinação abençoada +0 (ainda que difícil)
 
 
