@@ -1,0 +1,35 @@
+1 - Revitalização do Deserto Noatum
+
+* Aumento da taxa de experiência obtida através do abate dos Taurons. Incentivar o UP no pilar, área PvP. De forma com que seja mais 
+proveitoso do que o Pesadelo (M).
+* Continuar com o sistema de Fama pela quantidade de tauron abatido.
+* BOSS Noatum -> Inserir um novo boss, ou modificar o HP do Lugefer e possibilitar o drop de refinação abençoada +0 (ainda que difícil)
+
+
+2 - Arena PvP
+* Além dos despojos dos perdedores, o vencedor recebe uma Refinação Abençoada +0.
+
+
+3 - Coliseu 
+* Exclusivo para personagens MORTAIS;
+* Proibida utilização de Nyerds;
+* Premiação: Fame Guild ou Gold.
+
+4 - Corrigir Bugs
+* Bug Critico.
+* Bug Evocação Macro.
+* Bug Auto Mensagem não aparece acentos.
+* Bug Ração de Tigre de Fogo (Ao utilizar personagem é kikado).
+* Bug Pista +3 não ganha runas, (Canal Sephira).
+
+
+5 - Premium Neil
+* Inserir ração de Tigre de Fogo (Pac com 100).
+* Ração de Svaldfire-Sleipnir (Pac com 100).
+* Selo das Almas (10k)
+
+
+6 - Cubo da Maldade.
+* Ao entrar não aparece o Quiz.
+
+7 - Liberar RvR aos Sábados.
