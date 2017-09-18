@@ -9,14 +9,20 @@ proveitoso do que o Pesadelo (M).
 * BOSS Noatum -> Inserir um novo boss, ou modificar o HP do Lugefer e possibilitar o drop de refinação abençoada +0 (ainda que difícil)
 
 
+
+
 2 - Arena PvP **Em Processo - 90% Para finalizar**
 * Além dos despojos dos perdedores, o vencedor recebe uma Refinação Abençoada +0.
+
+
 
 
 3 - Coliseu **Em Processo.**
 * Exclusivo para personagens MORTAIS;
 * Proibida utilização de Nyerds;
 * Premiação: Fame Guild ou Gold.
+
+
 
 4 - Corrigir Bugs **Em Processo.**
 * Bug Critico.
@@ -26,13 +32,19 @@ proveitoso do que o Pesadelo (M).
 * Bug Pista +3 não ganha runas, (Canal Sephira).
 
 
+
+
 5 - Premium Neil **Em Processo.**
 * Inserir ração de Tigre de Fogo (Pac com 100).
 * Ração de Svaldfire-Sleipnir (Pac com 100).
 * Selo das Almas (10k)
 
 
+
+
 6 - Cubo da Maldade. **Em Processo - 89% Para finalizar**
 * Ao entrar não aparece o Quiz.
+
+
 
 7 - Liberar RvR aos Sábados. **Em Processo.**
