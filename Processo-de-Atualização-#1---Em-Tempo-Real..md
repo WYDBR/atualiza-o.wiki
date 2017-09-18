@@ -42,9 +42,9 @@ proveitoso do que o Pesadelo (M).
 
 
 
-6 - Cubo da Maldade. **Em Processo - 89% Para finalizar**
+6 - Cubo da Maldade. - (**Em Processo - 89% Para finalizar**)
 * Ao entrar não aparece o Quiz.
 
 
 
-7 - Liberar RvR aos Sábados. **Em Processo.**
+7 - Liberar RvR aos Sábados. - (****Em Processo****)
