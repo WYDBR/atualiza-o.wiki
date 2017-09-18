@@ -1,37 +1,37 @@
-Acompanhe em tempo real o status de cada modificação in-game.
+_Acompanhe em tempo real o status de cada modificação in-game._
 
 
 1 - Revitalização do Deserto Noatun - (**Em Processo - 60% Para finalizar**)
 
-* Aumento da taxa de experiência obtida através do abate dos Taurons.
-* Incentivar o UP no pilar, área PvP, de forma com que seja mais proveitoso do que o Pesadelo (M).
-* Continuar com o sistema de Fama pela quantidade de tauron abatido.  **Finalizado 100%**
-* BOSS Noatum -> Inserir um novo boss, ou modificar o HP do Lugefer e possibilitar o drop de refinação abençoada +0 (ainda que difícil)
+* _Aumento da taxa de experiência obtida através do abate dos Taurons._
+* _Incentivar o UP no pilar, área PvP, de forma com que seja mais proveitoso do que o Pesadelo (M)._
+* _Continuar com o sistema de Fama pela quantidade de tauron abatido.  **Finalizado 100%**_
+*_ BOSS Noatum -> Inserir um novo boss, ou modificar o HP do Lugefer e possibilitar o drop de refinação abençoada +0 (ainda que difícil)
 
 # 
 
 
 2 - Arena PvP  - (**Em Processo - 90% Para finalizar**)
-* Além dos despojos dos perdedores, o vencedor recebe uma Refinação Abençoada +0.
+* _Além dos despojos dos perdedores, o vencedor recebe uma Refinação Abençoada +0._
 
 # 
 
 
 3 - Coliseu - (****Em Processo****)
-* Exclusivo para personagens MORTAIS;
-* Proibida utilização de Nyerds;
-* Premiação: Fame Guild ou Gold.
+* _Exclusivo para personagens MORTAIS;_
+* _Proibida utilização de Nyerds;_
+*_ Premiação: Fame Guild ou Gold._
 
 # 
 
 4 - Corrigir Bugs - (****Em Processo****)
-* Bug Critico.
-* Bug Evocação Macro.
-* Bug Auto Mensagem não aparece acentos.
-* Bug Ração de Tigre de Fogo (Ao utilizar personagem é kikado). **Processo Iniciado**
-* Bug Pista +3 não ganha runas, (Canal Sephira).
-* Bug Cythera mp não está contabilizando o add no status.  **Processo em 95%**
-* Bug no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3
+* _Bug Critico._
+* _Bug Evocação Macro._
+* _Bug Auto Mensagem não aparece acentos._
+* _Bug Ração de Tigre de Fogo (Ao utilizar personagem é kikado). **Processo Iniciado**_
+* _Bug Pista +3 não ganha runas, (Canal Sephira)._
+* _Bug Cythera mp não está contabilizando o add no status.  **Processo em 95%**_
+* _Bug no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3_
 
 
 
@@ -42,19 +42,19 @@ Acompanhe em tempo real o status de cada modificação in-game.
 
 
 5 - Premium Neil - (**Em Processo - 95% Para finalizar**)
-* Inserir ração de Tigre de Fogo.
-* Ração de Svaldfire-Sleipnir.
-* Selo das Almas (10k)
+* _Inserir ração de Tigre de Fogo._
+* _Ração de Svaldfire-Sleipnir._
+* _Selo das Almas (10k)_
 
 
 # 
 
-6 - Cubo da Maldade. - (**Em Processo - 89% Para finalizar**)
-* Ao entrar não aparece o Quiz.
+6 - Cubo da Maldade. - (**Em Processo - 60% Para finalizar**)
+* _Ao entrar não aparece o Quiz._
 
 # 
 
-7 - Liberar RvR aos Sábados. - (****Em Processo****)
-
+7 - Ativar RvR - (****Em Processo****)
+* _Realizar upgrade e Liberar evento RvR aos Sábados._
 
 # 
