@@ -1,6 +1,3 @@
-Acompanhe em tempo real o status de cada modificação in-game.
-
-
 1 - Revitalização do Deserto Noatun - (**Em Processo - 60% Para finalizar**)
 
 * _Aumento da taxa de experiência obtida através do abate dos Taurons._
