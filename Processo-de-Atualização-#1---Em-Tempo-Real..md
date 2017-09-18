@@ -30,8 +30,13 @@ proveitoso do que o Pesadelo (M).
 * Bug Auto Mensagem não aparece acentos.
 * Bug Ração de Tigre de Fogo (Ao utilizar personagem é kikado).
 * Bug Pista +3 não ganha runas, (Canal Sephira).
-* Bug Cythera mp não está contabilizando o add no status.  - **Processo em 98 % **
+* Bug Cythera mp não está contabilizando o add no status.  - Processo em 98 % 
 * Bug no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3
+
+
+
+
+
 
 
 
