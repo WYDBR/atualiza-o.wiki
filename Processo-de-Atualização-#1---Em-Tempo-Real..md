@@ -3,7 +3,7 @@
 * _Aumento da taxa de experiência obtida através do abate dos Taurons._
 * _Incentivar o UP no pilar, área PvP, de forma com que seja mais proveitoso do que o Pesadelo (M)._
 * _Continuar com o sistema de Fama pela quantidade de tauron abatido.  **Finalizado 100%**_
-*_ BOSS Noatum -> Inserir um novo boss, ou modificar o HP do Lugefer e possibilitar o drop de refinação abençoada +0 (ainda que difícil)
+*_ BOSS Noatum -> Inserir um novo boss, ou modificar o HP do Lugefer e possibilitar o drop de refinação abençoada +0 (ainda que difícil).
 
 # 
 
@@ -16,8 +16,8 @@
 
 
 3 - Coliseum - (****Em Processo****)
-* _Exclusivo para personagens MORTAIS;_
-* _Proibida utilização de Nyerds;_
+* _Exclusivo apenas para personagens MORTAIS._
+* _Proibida utilização de Nyerds._
 *_ Premiação: Fame Guild ou Gold._
 
 # 
@@ -29,7 +29,7 @@
 * _Bug Ração de Tigre de Fogo (Ao utilizar personagem é kikado). **Processo Iniciado**_
 * _Bug Pista +3 não ganha runas, (Canal Sephira)._
 * _Bug Cythera mp não está contabilizando o add no status.  **Processo em 95%**_
-* _Bug no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3_
+* _Bug no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3._
 
 
 
@@ -42,7 +42,7 @@
 5 - Premium Neil - (**Processo em 90%**)
 * _Inserir ração de Tigre de Fogo._
 * _Ração de Svaldfire-Sleipnir._
-* _Selo das Almas (10k)_
+* _Selo das Almas (10k)._
 
 
 # 
