@@ -55,3 +55,6 @@
 * _Realizar upgrade e Liberar evento RvR aos Sábados._
 
 # 
+
+8 - Guerra de Torres  (**Finalizado 100%**)
+* Alterar horário para 23 horas no horário de Brasília.
