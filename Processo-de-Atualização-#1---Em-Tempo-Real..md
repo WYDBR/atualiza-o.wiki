@@ -57,16 +57,20 @@
 
 # 
 
-8 - Guerra de Torres  (**Finalizado 100%**)
+8 - Guerra de Torres  (**Finalizado 100%**) 19/09/17
 * Alterar horário para 23horas no horário de Brasília.
 
 # 
 
-9 - Kefra (**Finalizado 100%**)
-* Corrigir pequenos bugs ao matar Kefra 
+9 - Kefra (**Finalizado 100%**) Data: 19/09/17
+* Corrigir pequenos bugs ao matar Kefra.
 
 
 # 
 
-10- Valores do Cash (**Processo em 20%**)
+10 - Valores do Cash (**Processo em 20%**)
 * _Reajustar valores da Moeda Cash._
+
+
+11 - Client (**Finalizado 100%**) Data: 19/09/17
+* # Novo Client disponível para download
