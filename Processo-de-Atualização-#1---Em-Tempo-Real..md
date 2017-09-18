@@ -30,6 +30,8 @@ proveitoso do que o Pesadelo (M).
 * Bug Auto Mensagem não aparece acentos.
 * Bug Ração de Tigre de Fogo (Ao utilizar personagem é kikado).
 * Bug Pista +3 não ganha runas, (Canal Sephira).
+* Bug Cythera mp não está contabilizando o add no status.  - **Processo em 98 % **
+* Bug no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3
 
 
 
@@ -48,3 +50,12 @@ proveitoso do que o Pesadelo (M).
 
 
 7 - Liberar RvR aos Sábados. - (****Em Processo****)
+
+
+
+
+
+- mobs após mortos continuam na tela, fazendo com q o personagem na mude de target.
+
+- problemas no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3
+- ban automático por invasão de pista msm a mesma não ocorrendo.
