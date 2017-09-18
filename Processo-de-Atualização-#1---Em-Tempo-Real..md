@@ -1,4 +1,4 @@
-1 - Revitalização do Deserto Noatun - (**Em Processo - 60% Para finalizar**)
+1 - Revitalização do Deserto Noatun - (**Processo em 60%**)
 
 * _Aumento da taxa de experiência obtida através do abate dos Taurons._
 * _Incentivar o UP no pilar, área PvP, de forma com que seja mais proveitoso do que o Pesadelo (M)._
@@ -8,7 +8,7 @@
 # 
 
 
-2 - Arena PvP  - (**Em Processo - 90% Para finalizar**)
+2 - Arena PvP  - (**Processo em 90%**)
 * _Além dos despojos dos perdedores, o vencedor recebe uma Refinação Abençoada +0._
 
 # 
@@ -38,7 +38,7 @@
 
 
 
-5 - Premium Neil - (**Em Processo - 90% Para finalizar**)
+5 - Premium Neil - (**Processo em 90%**)
 * _Inserir ração de Tigre de Fogo._
 * _Ração de Svaldfire-Sleipnir._
 * _Selo das Almas (10k)_
@@ -46,7 +46,7 @@
 
 # 
 
-6 - Cubo da Maldade. - (**Em Processo - 60% Para finalizar**)
+6 - Cubo da Maldade. - (**Processo em 60%**)
 * _Ao entrar não aparece o Quiz._
 
 # 
@@ -57,4 +57,10 @@
 # 
 
 8 - Guerra de Torres  (**Finalizado 100%**)
-* Alterar horário para 23 horas no horário de Brasília.
+*_ Alterar horário para 23 horas no horário de Brasília._
+
+
+# 
+
+9 - Valores do Cash (**Processo em 20%**)
+* _Reajustar valores da Moeda Cash._
