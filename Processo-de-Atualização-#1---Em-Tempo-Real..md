@@ -1,4 +1,4 @@
-1 - Revitalização do Deserto Noatun - (**Processo em 60%**)
+1 - Revitalização do Deserto Noatun - (**Processo em 62%**)
 
 * _Aumento da taxa de experiência obtida através do abate dos Taurons._
 * _Incentivar o UP no pilar, área PvP, de forma com que seja mais proveitoso do que o Pesadelo (M)._
@@ -39,7 +39,7 @@
 
 
 
-5 - Premium Neil - (**Processo em 90%**)
+5 - Premium Neil - (**Processo em 91%**)
 * _Inserir ração de Tigre de Fogo._
 * _Ração de Svaldfire-Sleipnir._
 * _Selo das Almas (10k)._
@@ -47,7 +47,7 @@
 
 # 
 
-6 - Cubo da Maldade. - (**Processo em 60%**)
+6 - Cubo da Maldade. - (**Processo em 62%**)
 * _Ao entrar não aparece o Quiz._
 
 # 
@@ -68,7 +68,7 @@
 
 # 
 
-10 - Valores do Cash (**Processo em 20%**)
+10 - Valores do Cash (**Processo em 53%**)
 * _Reajustar valores da Moeda Cash._
 
 #
