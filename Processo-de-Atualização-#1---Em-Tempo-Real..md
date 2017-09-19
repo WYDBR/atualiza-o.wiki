@@ -80,7 +80,7 @@
 
 12 - Novo WebSite - (****Em Progresso****)
 * _Um novo site exclusivo já está sendo desenvolvido para melhor atende-los!_
-* _Novo Painel administrativo para jogadores._ (**Progresso em 82%**)4
+* _Novo Painel administrativo para jogadores._ (**Progresso em 82%**)
 * _Novo sistema Compra de Cash._ (**Progresso em 84%**)
 * _Novo sistema troca de senha._ (**Progresso em 83%**)
 * _Novo sistema confirmação de e-mail._ (**Progresso em 90%**)
