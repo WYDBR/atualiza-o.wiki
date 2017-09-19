@@ -1,4 +1,4 @@
-1 - Revitalização do Deserto Noatun - (**Progresso em 62%**)
+1 - Revitalização do Deserto Noatun - (**Progresso em 61%**)
 
 * _Aumento da taxa de experiência obtida através do abate dos Taurons._
 * _Incentivar o UP no pilar, área PvP, de forma com que seja mais proveitoso do que o Pesadelo (M)._
@@ -8,7 +8,7 @@
 # 
 
 
-2 - Arena PvP  - (**Progresso em 90%**)
+2 - Arena PvP  - (**Progresso em 91%**)
 * _Corrigir Registro de Grupo._
 * _Alem do bônus, adicionar ao time vencedor uma Refinação Abençoada +0._
 
@@ -39,7 +39,7 @@
 
 
 
-5 - Premium Neil - (**Progresso em 91%**)
+5 - Premium Neil - (**Progresso em 93%**)
 * _Inserir ração de Tigre de Fogo._
 * _Ração de Svaldfire-Sleipnir._
 * _Selo das Almas (10k)._
@@ -47,7 +47,7 @@
 
 # 
 
-6 - Cubo da Maldade. - (**Progresso em 62%**)
+6 - Cubo da Maldade. - (**Progresso em 63%**)
 * _Ao entrar não aparece o Quiz._
 
 # 
@@ -68,7 +68,7 @@
 
 # 
 
-10 - Valores do Cash (**Progresso em 53%**)
+10 - Valores do Cash (**Progresso em 55%**)
 * _Reajustar valores da Moeda Cash._
 
 #
@@ -80,8 +80,6 @@
 
 12 - Novo WebSite - (****Em Progresso****)
 * _Um novo site exclusivo já está sendo desenvolvido para melhor atende-los!_
-
-* _Novo Site exclusivo._ (**Progresso em 01%**)
 * _Novo Painel administrativo para jogadores._ (**Progresso em 82%**)
 * _Novo sistema Compra de Cash._ (**Progresso em 84%**)
 * _Novo sistema troca de senha._ (**Progresso em 83%**)
