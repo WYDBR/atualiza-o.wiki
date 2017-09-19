@@ -9,7 +9,7 @@
 
 
 2 - Arena PvP  - (**Progresso em 91%**)
-* _Corrigir Registro de Grupo._
+* _Corrigir Registro de Grupo._ **Atenção necessária!**
 * _Alem do bônus, adicionar ao time vencedor uma Refinação Abençoada +0._
 
 # 
@@ -28,7 +28,7 @@
 * _Bug Auto Mensagem não aparece acentos._
 * _Bug Ração de Tigre de Fogo (Ao utilizar personagem é kikado). **Progresso Iniciado**_
 * _Bug Pista +3 não ganha runas, (Canal Sephira)._
-* _Bug Cythera mp não está contabilizando o add no status.  **Progresso em 96%**_
+* _Bug Cythera mp não está contabilizando o add no status.  **Atenção necessária!**
 * _Bug no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3._
 
 
@@ -40,7 +40,7 @@
 
 
 5 - Premium Neil - (**Progresso em 93%**)
-* _Inserir ração de Tigre de Fogo._
+* _Inserir ração de Tigre de Fogo._ **Atenção necessária!**
 * _Ração de Svaldfire-Sleipnir._
 * _Selo das Almas (10k)._
 
