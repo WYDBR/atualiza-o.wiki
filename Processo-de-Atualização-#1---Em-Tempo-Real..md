@@ -8,7 +8,7 @@
 # 
 
 
-2 - Arena PvP  - (**Progresso em 91%**)
+2 - Arena PvP  - (**Progresso em 92%**)
 * _Corrigir Registro de Grupo._ **Atenção necessária!**
 * _Alem do bônus, adicionar ao time vencedor uma Refinação Abençoada +0._
 
@@ -39,7 +39,7 @@
 
 
 
-5 - Premium Neil - (**Progresso em 93%**)
+5 - Premium Neil - (**Progresso em 94%**)
 * _Inserir ração de Tigre de Fogo._ **Atenção necessária!**
 * _Ração de Svaldfire-Sleipnir._
 * _Selo das Almas (10k)._
