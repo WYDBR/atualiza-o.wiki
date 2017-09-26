@@ -79,7 +79,9 @@
 # 
 
 12 - Novo WebSite -
-* _Novo Layout/Visual Exclusivo._ (**Progresso em 59%**)
+* _Novo Layout/Visual Exclusivo: [Clique aqui para ver novo site](https://clientes.flexpoint.com.br/uploads/tasks/153/0000175_layv1.jpg)_ (**Progresso em 50%**)
+
+
 
 * _Novo Painel administrativo para jogadores._ (**Progresso em 100%**)
 * _Novo sistema Compra de Cash._ (**Progresso em 100%**)
