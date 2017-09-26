@@ -8,7 +8,7 @@
 # 
 
 
-2 - Arena PvP  - (**Progresso em 92%**)
+2 - Arena PvP  - (**Finalizado 100%**) - Data: 26/09/17
 * _Corrigir Registro de Grupo._ **Atenção necessária!**
 * _Alem do bônus, adicionar ao time vencedor uma Refinação Abençoada +0._
 
@@ -39,8 +39,8 @@
 
 
 
-5 - Premium Neil - (**Progresso em 94%**)
-* _Inserir ração de Tigre de Fogo._ **Atenção necessária!**
+5 - Premium Neil - (**Finalizado 100%**) - Data: 26/09/17
+* _Inserir ração de Tigre de Fogo._ 
 * _Ração de Svaldfire-Sleipnir._
 * _Selo das Almas (10k)._
 
@@ -62,7 +62,7 @@
 
 # 
 
-9 - Kefra (**Finalizado 100%**) - Data: 19/09/17
+9 - Kefra (**Finalizado 100%**) - Data: 26/09/17
 * Corrigir pequenos bugs ao matar Kefra.
 
 
@@ -79,7 +79,7 @@
 # 
 
 12 - Novo WebSite -
-* _Novo Layout/Visual Exclusivo._ (**Progresso em 1%**)
+* _Novo Layout/Visual Exclusivo._ (**Progresso em 59%**)
 
 * _Novo Painel administrativo para jogadores._ (**Progresso em 100%**)
 * _Novo sistema Compra de Cash._ (**Progresso em 100%**)
