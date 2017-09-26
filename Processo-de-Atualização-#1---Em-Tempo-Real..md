@@ -39,8 +39,8 @@
 
 
 
-5 - Premium Neil - (**Finalizado 100%**) - Data: 26/09/17
-* _Inserir ração de Tigre de Fogo._ 
+5 - Premium Neil - (**Finalizado 100%**) - Data: 26/09/17 
+* _Inserir ração de Tigre de Fogo._  ITEM ADICIONADO POR 200 CASH, Devido bug visual o mesmo está parecendo por 20000 Cash, correção em andamento.
 * _Ração de Svaldfire-Sleipnir._
 * _Selo das Almas (10k)._
 
