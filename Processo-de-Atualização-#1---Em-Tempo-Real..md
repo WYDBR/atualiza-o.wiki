@@ -1,4 +1,4 @@
-1 - Revitalização do Deserto Noatun - (**Progresso em 61%**)
+1 - Revitalização do Deserto Noatun - (**Progresso em 62%**)
 
 * _Aumento da taxa de experiência obtida através do abate dos Taurons._
 * _Incentivar o UP no pilar, área PvP, de forma com que seja mais proveitoso do que o Pesadelo (M)._
@@ -47,7 +47,7 @@
 
 # 
 
-6 - Cubo da Maldade. - (**Progresso em 63%**)
+6 - Cubo da Maldade. - (**Progresso em 60%**)
 * _Ao entrar não aparece o Quiz._
 
 # 
@@ -57,7 +57,7 @@
 
 # 
 
-8 - Guerra de Torres  (**Finalizado 100%**) - Data: 19/09/17
+8 - Guerra de Torres  (**Finalizado 100%**) - Data: 26/09/17
 * Alterar horário para 23horas no horário de Brasília.
 
 # 
@@ -73,7 +73,7 @@
 
 #
 
-11 - Client (**Progresso 100%**) - Data: 19/09/17
+11 - Client (**Progresso 100%**) - Data: 26/09/17
 * _Novo Client disponível para download._
 
 # 
