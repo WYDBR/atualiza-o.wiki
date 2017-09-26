@@ -8,7 +8,7 @@
 # 
 
 
-2 - Arena PvP  - (**Finalizado 100%**) - Data: 26/09/17
+2 - Arena PvP  - (**Progresso em 97%**)
 * _Corrigir Registro de Grupo._ **Atenção necessária!**
 * _Alem do bônus, adicionar ao time vencedor uma Refinação Abençoada +0._
 
