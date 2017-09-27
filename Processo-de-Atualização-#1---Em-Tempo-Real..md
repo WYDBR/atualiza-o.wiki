@@ -26,10 +26,10 @@
 * _Bug Critico._
 * _Bug Evocação Macro._
 * _Bug Auto Mensagem não aparece acentos._
-* _Bug Ração de Tigre de Fogo (Ao utilizar personagem é kikado). **Progresso Iniciado**_
-* _Bug Pista +3 não ganha runas, (Canal Sephira)._
+* _Bug Ração de Tigre de Fogo (Ao utilizar personagem é kikado). (**Finalizado 100%**) - Data: 26/09/17 
+* _Bug Pista +3 não ganha runas. (**Finalizado 100%**) - Data: 26/09/17 
 * _Bug Cythera mp não está contabilizando o add no status.  **Atenção necessária!**
-* _Bug no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3._
+* _Bug no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3._ (**Finalizado 100%**) - Data: 26/09/17 
 
 
 
@@ -41,7 +41,7 @@
 
 5 - Premium Neil - (**Finalizado 100%**) - Data: 26/09/17 
 * _Inserir ração de Tigre de Fogo._  ITEM ADICIONADO POR 200 CASH, Devido bug visual o mesmo está parecendo por 20000 Cash, correção em andamento.
-* _Ração de Svaldfire-Sleipnir._
+* _Ração de Svaldfire-Sleipnir._ 
 * _Selo das Almas (10k)._
 
 
