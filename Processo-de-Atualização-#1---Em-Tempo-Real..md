@@ -92,6 +92,8 @@
 * _Novo sistema de recuperação de conta._ (**Progresso em 100%**)
 * _Novo sistema de trocar senha numérica._ (**Progresso em 100%**)
 
+# 
+
 13 - Mana do Batedor.
 * _Verificar Drop Mana do Batedor._ (Sephira)
 
