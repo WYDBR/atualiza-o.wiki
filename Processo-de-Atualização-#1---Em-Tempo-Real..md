@@ -79,7 +79,7 @@
 # 
 
 12 - Novo WebSite -
-* _Novo Layout/Visual Exclusivo: [Clique aqui para ver novo site](https://clientes.flexpoint.com.br/uploads/tasks/153/0000175_layv1.jpg)_ (**Progresso em 50%**)
+* _Novo Layout/Visual Exclusivo: [Clique aqui para ver novo site](https://clientes.flexpoint.com.br/uploads/tasks/153/0000175_layv1.jpg)_ (**Progresso em 53%**)
 
 
 
@@ -92,4 +92,4 @@
 * _Novo sistema de trocar senha numérica._ (**Progresso em 100%**)
 
 
-## Manutenção Programada: Estaremos realizando manutenção Terça-Feira 26/09/2017 às 01:00H no horário de Brasília.
+## Manutenção Programada: Estaremos realizando manutenção Quarta-Feira 27/09/2017 às 23:59H no horário de Brasília.
