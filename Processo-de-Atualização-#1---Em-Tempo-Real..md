@@ -1,4 +1,4 @@
-1 - Revitalização do Deserto Noatun - (**Progresso em 62%**)
+- Revitalização do Deserto Noatun - (**Progresso em 62%**)
 
 * _Aumento da taxa de experiência obtida através do abate dos Taurons._
 * _Incentivar o UP no pilar, área PvP, de forma com que seja mais proveitoso do que o Pesadelo (M)._
@@ -8,21 +8,14 @@
 # 
 
 
-2 - Arena PvP  - (**Progresso em 100% - Aguardando Manutenção.**)
-* _Corrigir Registro de Grupo._ **Atenção necessária!**
-* _Alem do bônus, adicionar ao time vencedor uma Refinação Abençoada +0._
-
-# 
-
-
-3 - Coliseum - (****Em Progresso****)
+- Coliseum - (****Em Progresso****)
 * _Exclusivo apenas para personagens MORTAIS._
 * _Proibida utilização de Nyerds._
 * _Premiação: Fame Guild ou Gold._
 
 # 
 
-4 - Corrigir Bugs - (****Em Progresso****)
+ - Corrigir Bugs - (****Em Progresso****)
 * _Bug Critico._
 * _Bug Evocação Macro._
 * _Bug Cythera mp não está contabilizando o add no status.  **Atenção necessária!**
@@ -41,7 +34,7 @@
 
 
 5 - Premium Neil - (**Finalizado 100%**) - Data: 26/09/17 
-* _Inserir ração de Tigre de Fogo._  ITEM ADICIONADO POR 200 CASH, Devido bug visual o mesmo está parecendo por 20000 Cash, correção em andamento.
+* _Inserir ração de Tigre de Fogo._ 
 * _Ração de Svaldfire-Sleipnir._ 
 * _Selo das Almas (10k)._
 
@@ -92,9 +85,25 @@
 * _Novo sistema de recuperação de conta._ (**Progresso em 100%**)
 * _Novo sistema de trocar senha numérica._ (**Progresso em 100%**)
 
-# 
-
-13 - Mana do Batedor.
-* _Verificar Drop Mana do Batedor._ (Sephira)
+# # # 
 
 ## Manutenção Programada: Estaremos realizando manutenção Quarta-Feira 27/09/2017 às 23:59H no horário de Brasília.
+
+
+1 - Mana do Batedor.
+* _Verificar Drop Mana do Batedor._ (Sephira)
+
+
+2 - Arena PvP
+* _Corrigir Registro de Grupo._ 
+
+
+3 - Visual do Valor Ração de TF.
+
+* _Corrigir o item Ração de Tigre de Fogo o mesmo foi adicionado na loja por 200 Cash, porém dedivo bug visual está aparecendo por 20000 Cash._
+
+
+4 - Sistema de Automessage.
+* _Bug Auto Mensagem não aparece acentos._
+
+
