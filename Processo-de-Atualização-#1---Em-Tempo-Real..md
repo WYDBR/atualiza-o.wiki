@@ -8,7 +8,7 @@
 # 
 
 
-2 - Arena PvP  - (**Progresso em 97%**)
+2 - Arena PvP  - (**Progresso em 100% - Aguardando Manutenção.**)
 * _Corrigir Registro de Grupo._ **Atenção necessária!**
 * _Alem do bônus, adicionar ao time vencedor uma Refinação Abençoada +0._
 
@@ -25,10 +25,11 @@
 4 - Corrigir Bugs - (****Em Progresso****)
 * _Bug Critico._
 * _Bug Evocação Macro._
+* _Bug Cythera mp não está contabilizando o add no status.  **Atenção necessária!**
 * _Bug Auto Mensagem não aparece acentos._
+
 * _Bug Ração de Tigre de Fogo (Ao utilizar personagem é kikado). (**Finalizado 100%**) - Data: 26/09/17 
 * _Bug Pista +3 não ganha runas. (**Finalizado 100%**) - Data: 26/09/17 
-* _Bug Cythera mp não está contabilizando o add no status.  **Atenção necessária!**
 * _Bug no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3._ (**Finalizado 100%**) - Data: 26/09/17 
 
 
