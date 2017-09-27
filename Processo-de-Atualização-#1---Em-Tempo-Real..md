@@ -19,9 +19,9 @@
  - Corrigir Bugs - (****Em Progresso****)
 * _Bug Critico._
 * _Bug Evocação Macro._
-* _Bug Cythera mp não está contabilizando o add no status.  **Atenção necessária!**
-* _Bug Ração de Tigre de Fogo (Ao utilizar personagem é kikado). (**Finalizado 100%**)
-* _Bug Pista +3 não ganha runas. (**Finalizado 100%**)
+* _Bug Cythera mp não está contabilizando o add no status._
+* _Bug Ração de Tigre de Fogo (Ao utilizar personagem é kikado)._ (**Finalizado 100%**)
+* _Bug Pista +3 não ganha runas._ (**Finalizado 100%**)
 * _Bug no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3._ (**Finalizado 100%**)
 
 
