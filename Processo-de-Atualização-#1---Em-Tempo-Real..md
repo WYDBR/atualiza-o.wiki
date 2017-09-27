@@ -89,8 +89,8 @@
 
 
 2 - Arena PvP
-* _Corrigir Registro de Grupo e testar evento.
-* _Adicionar o Npc do evento ao lado da Kibita e do mesmo tamanho.
+* _Corrigir Registro de Grupo e testar evento._
+* _Adicionar o Npc do evento ao lado da Kibita e do mesmo tamanho._
 
 
 3 - Visual do Valor Ração de TF.
