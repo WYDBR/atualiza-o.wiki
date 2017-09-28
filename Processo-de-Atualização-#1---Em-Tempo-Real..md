@@ -85,19 +85,19 @@
 # Correções:
 
 1 -Mana do Batedor.
-* _Verificar Drop Mana do Batedor._ (Sephira)
+* _Verificar Drop Mana do Batedor._ (**Progresso em 100%**)
 
 
 2 - Arena PvP
-* _Corrigir Registro de Grupo e testar evento._
-* _Adicionar o Npc do evento ao lado da Kibita e do mesmo tamanho._
+* _Corrigir Registro de Grupo e testar evento._ (**Progresso em 100%**)
+* _Adicionar o Npc do evento ao lado da Kibita e do mesmo tamanho._ (**Progresso em 100%**)
 
 
 3 - Visual do Valor Ração de TF.
-* _Corrigir o item Ração de Tigre de Fogo o mesmo foi adicionado na loja por 200 Cash, porém dedivo bug visual está aparecendo por 20000 Cash._
+* _Corrigir o item Ração de Tigre de Fogo o mesmo foi adicionado na loja por 200 Cash, porém dedivo bug visual está aparecendo por 20000 Cash._ (**Progresso em 100%**)
 
 
 4 - Sistema de Automessage.
-* _Bug Auto Mensagem não aparece acentos._
+* _Bug Auto Mensagem não aparece acentos._ (**Progresso em 100%**)
 
 
