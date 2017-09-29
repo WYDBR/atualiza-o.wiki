@@ -97,7 +97,7 @@
 
 
 
-4 - Sistema de Automessage. (**Finalizado 100%**)
+4 - Sistema de Automessage. (**Pendente**)
 * _Bug Auto Mensagem não aparece acentos._
 
 
