@@ -69,15 +69,8 @@
 * _Novo sistema de Guild Mark._ (**Progresso em 49%**)
 
 # 
-- Adicionar incentivo aos novos jogadores que criarem contas.
-- Adicionar Bosses Diários.
-- Adicionar eventos Diários.
-- Adicionar Arena PVP no Canal Sephira.
 
-
-# 
-
-### Manutenção Programada: Estaremos realizando manutenção Quarta-Feira 27/09/2017 às 23:59H no horário de Brasília.
+### Manutenção Programada: Estaremos realizando manutenção Quarta-Feira 27/09/2017 às 23:59H no horário de Brasília. - Manutenção finalizada -
 
 # Correções:
 
@@ -97,12 +90,8 @@
 
 
 
-4 - Sistema de Automessage. (**Pendente**)
-* _Bug Auto Mensagem não aparece acentos._
 
-
-
-5 - Corrigir bugs. (**Finalizado 100%**)
+4 - Corrigir bugs. (**Finalizado 100%**)
 * _Bug Ração de Tigre de Fogo (Ao utilizar personagem é kikado)._ 
 * _Bug Pista +3 não ganha runas._
 * _Bug no Drop de runas nas pistas de Torre+1 e da Lobo/Bruxa+3._
@@ -114,3 +103,11 @@
 * _Ração de Svaldfire-Sleipnir._ 
 * _Selo das Almas (10k)._
 
+# 
+
+### Próxima manutenção
+- Adicionar incentivo aos novos jogadores que criarem contas.
+- Adicionar Bosses Diários.
+- Adicionar eventos Diários.
+- Adicionar Arena PVP no Canal Sephira.
+- Liberar acentos no sistema de Auto Message.
