@@ -69,6 +69,13 @@
 * _Novo sistema de Guild Mark._ (**Progresso em 49%**)
 
 # 
+- Adicionar incentivo aos novos jogadores que criarem contas.
+- Adicionar Bosses Diários.
+- Adicionar eventos Diários.
+- Adicionar Arena PVP no Canal Sephira.
+
+
+# 
 
 ### Manutenção Programada: Estaremos realizando manutenção Quarta-Feira 27/09/2017 às 23:59H no horário de Brasília.
 
